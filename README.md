@@ -20,55 +20,23 @@ Milhões de pessoas têm dinheiro parado na poupança ou não sabem onde investi
 
 - 💬 **Chat interativo** com IA generativa (Claude Sonnet)
 - 👤 **Perfil do investidor** personalizado com carteira e metas
-- 📊 **Métricas em tempo real** de qualidade das respostas
+- 📊 **Métricas de avaliação** de qualidade das respostas (segurança, precisão e coerência)
 - 🛡️ **Anti-alucinação** com base de conhecimento fechada
 - 🎯 **Sugestões rápidas** contextualizadas ao perfil do cliente
 - 📋 **Pitch estruturado** para apresentação do projeto
 
 ---
 
-## 🏗️ Arquitetura
+## 📌 Status do projeto
 
-```
-finia-agente-financeiro/
-├── src/
-│   └── App.jsx              # Componente principal (React + Claude API)
-├── docs/
-│   ├── 01-documentacao-agente.md
-│   ├── 02-base-conhecimento.md
-│   ├── 03-prompts.md
-│   ├── 04-metricas.md
-│   └── 05-pitch.md
-├── data/
-│   ├── perfil_investidor.json
-│   ├── produtos_financeiros.json
-│   └── transacoes.json
-└── README.md
-```
+Protótipo funcional construído com apoio de IA generativa (React + Claude API). O código original não foi preservado, então este repositório documenta o projeto: funcionalidades, base de conhecimento fechada e métricas de avaliação. Uma nova versão está em desenvolvimento.
 
 ---
 
 ## ⚙️ Como Executar
 
-### Pré-requisitos
-- Node.js 18+
-- Chave de API da Anthropic (claude.ai/settings)
+Disponível quando a nova versão for publicada.
 
-### Instalação
-
-```bash
-# Clone o repositório
-git clone https://github.com/SEU_USUARIO/finia-agente-financeiro.git
-cd finia-agente-financeiro
-
-# Instale as dependências
-npm install
-
-# Execute
-npm run dev
-```
-
-> O arquivo `src/App.jsx` usa o endpoint da Anthropic diretamente. Em produção, mova a chamada de API para um backend para proteger sua chave.
 
 ---
 
@@ -80,7 +48,7 @@ npm run dev
 | System prompt | Regras explícitas proibindo invenção de dados financeiros |
 | Aviso CVM | Alerta automático sobre limitações regulatórias |
 | Edge cases | Tratamento de perguntas fora do escopo e tentativas de bypass |
-| Métricas | Taxa de segurança, precisão e coerência monitoradas em tempo real |
+| Métricas | Taxa de segurança, precisão e coerência definidas para a avaliação das respostas |
 
 ---
 
@@ -94,10 +62,10 @@ npm run dev
 
 ## 🎤 Pitch
 
-**Problema**: Brasileiros sem acesso a consultoria financeira personalizada.  
-**Solução**: Agente IA com base de conhecimento fechada e personalização real.  
-**Diferencial**: Opera em contexto validado — não alucina taxas nem inventa produtos.  
-**Inspiração**: BIA (Bradesco), Inteligência de Investimentos Itaú — mas acessível a todos.
+- **Problema**: Brasileiros sem acesso a consultoria financeira personalizada.
+- **Solução**: Agente IA com base de conhecimento fechada e personalização real.
+- **Diferencial**: Opera em contexto validado — não alucina taxas nem inventa produtos.
+- **Inspiração**: BIA (Bradesco), Inteligência de Investimentos Itaú — mas acessível a todos.
 
 ---
 
